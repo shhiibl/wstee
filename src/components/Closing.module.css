@@ -1,0 +1,79 @@
+.section {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(4rem, 10vh, 8rem) clamp(1.5rem, 8vw, 8rem);
+  background: var(--black);
+  position: relative;
+}
+
+.rule {
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(201, 169, 110, 0.2),
+    transparent
+  );
+}
+
+.romanNum {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(0.6rem, 1.4vw, 0.75rem);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: clamp(1.5rem, 3vh, 2.5rem);
+  opacity: 0;
+  transform: translateY(10px);
+  will-change: opacity, transform;
+}
+
+.headline {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(3.5rem, 10vw, 9rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  color: var(--ivory);
+  text-align: center;
+  margin-bottom: clamp(2.5rem, 6vh, 4rem);
+  opacity: 0;
+  transform: translateY(20px);
+  will-change: opacity, transform;
+}
+
+.sub {
+  font-family: var(--sans);
+  font-size: clamp(0.75rem, 1.6vw, 0.9rem);
+  font-weight: 200;
+  letter-spacing: 0.15em;
+  color: var(--dim);
+  text-transform: uppercase;
+  margin-bottom: clamp(5rem, 12vh, 9rem);
+  opacity: 0;
+  transform: translateY(10px);
+  will-change: opacity, transform;
+}
+
+.sig {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(0.7rem, 1.4vw, 0.85rem);
+  color: rgba(122, 117, 112, 0.5);
+  letter-spacing: 0.08em;
+  position: absolute;
+  bottom: clamp(2rem, 4vh, 3rem);
+  opacity: 0;
+  transform: translateY(10px);
+  will-change: opacity, transform;
+}

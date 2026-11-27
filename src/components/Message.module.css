@@ -1,0 +1,98 @@
+.section {
+  background: var(--black);
+  padding: clamp(6rem, 15vh, 12rem) clamp(1.5rem, 8vw, 8rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.eyebrow {
+  font-family: var(--sans);
+  font-size: clamp(0.55rem, 1.2vw, 0.65rem);
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: clamp(2.5rem, 6vh, 4rem);
+  opacity: 0;
+  transform: translateY(12px);
+  will-change: opacity, transform;
+}
+
+.headline {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(2.8rem, 7vw, 6rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+  text-align: center;
+  max-width: 900px;
+  margin-bottom: clamp(3rem, 8vh, 6rem);
+  opacity: 0;
+  transform: translateY(16px);
+  will-change: opacity, transform;
+}
+
+.divider {
+  width: 1px;
+  height: clamp(3rem, 7vh, 5rem);
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  margin-bottom: clamp(3rem, 7vh, 5rem);
+  opacity: 0;
+  transform: scaleY(0);
+  transform-origin: top;
+  will-change: opacity, transform;
+}
+
+.body {
+  max-width: 560px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.to {
+  font-family: var(--sans);
+  font-size: clamp(0.55rem, 1.2vw, 0.65rem);
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin-bottom: 1.2rem;
+  opacity: 0;
+  transform: translateY(10px);
+  will-change: opacity, transform;
+}
+
+.username {
+  font-family: var(--serif);
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-weight: 400;
+  color: var(--gold-lt);
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: clamp(2rem, 5vh, 3.5rem);
+  opacity: 0;
+  transform: translateY(10px);
+  will-change: opacity, transform;
+}
+
+.para {
+  font-family: var(--sans);
+  font-size: clamp(0.85rem, 1.8vw, 1rem);
+  font-weight: 200;
+  line-height: 1.9;
+  color: var(--text);
+  margin-bottom: clamp(1.5rem, 3vh, 2rem);
+  opacity: 0;
+  transform: translateY(12px);
+  will-change: opacity, transform;
+}
+
+.para:last-child {
+  margin-bottom: 0;
+}

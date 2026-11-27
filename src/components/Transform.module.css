@@ -1,0 +1,80 @@
+.section {
+  position: relative;
+  width: 100%;
+  height: 300svh;
+  background: var(--black);
+  overflow: hidden;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 60% at 50% 50%,
+    rgba(201, 169, 110, 0.05) 0%,
+    transparent 65%
+  );
+  opacity: 0;
+  pointer-events: none;
+}
+
+.numberWrapper {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(14rem, 35vw, 28rem);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  color: var(--ivory);
+  user-select: none;
+}
+
+.digit1 {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+
+.morphContainer {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.digit8,
+.digit9 {
+  display: inline-block;
+  will-change: transform, opacity, filter;
+}
+
+.digit9 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+}
+
+.goldLine {
+  position: absolute;
+  bottom: -1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  opacity: 0;
+}

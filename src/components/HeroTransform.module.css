@@ -1,0 +1,130 @@
+/* ── Tall section to give scroll room ── */
+.section {
+  position: relative;
+  width: 100%;
+  height: 320svh;
+  background: var(--black);
+}
+
+/* ── Sticky viewport that holds the visual ── */
+.sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ── Ambient radial glow ── */
+.bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 65% 55% at 50% 50%,
+    rgba(201, 169, 110, 0.07) 0%,
+    transparent 68%
+  );
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+/* ── Number block ── */
+.numberWrapper {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(14rem, 35vw, 28rem);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  color: var(--ivory);
+  user-select: none;
+
+  /* GSAP entrance */
+  opacity: 0;
+  transform: translateY(20px) scale(0.97);
+  will-change: opacity, transform;
+}
+
+.digit1 {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+
+/* Fixed-size container so layout never shifts */
+.morphContainer {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.digit8,
+.digit9 {
+  display: inline-block;
+  will-change: transform, opacity, filter;
+}
+
+.digit9 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+}
+
+/* Gold accent line revealed at end */
+.goldLine {
+  position: absolute;
+  bottom: -1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  opacity: 0;
+}
+
+/* ── Scroll hint ── */
+.hint {
+  position: absolute;
+  bottom: clamp(2rem, 5vh, 3.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.hint span {
+  font-family: var(--sans);
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.scrollLine {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--dim), transparent);
+  animation: pulse 2s ease-in-out infinite;
+  transform-origin: top;
+}
+
+@keyframes pulse {
+  0%   { transform: scaleY(0); opacity: 0; }
+  50%  { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1); opacity: 0; }
+}
